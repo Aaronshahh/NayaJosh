@@ -138,7 +138,7 @@ const linkedCategories: TravelCategory[] = [
       {
         name: "Celebration Square",
         desc: "Downtown Mississauga's gathering place — fountains, festivals, and summer events",
-        href: "https://culture.mississauga.ca/celebration-square",
+        href: "https://www.mississauga.ca/arts-and-culture/locations/celebration-square/",
       },
       {
         name: "Port Credit & the waterfront",

@@ -221,6 +221,12 @@ export function RSVP() {
       return;
     }
 
+    const email = String(formData.get("email") ?? "").trim();
+    if (!email || !email.includes("@")) {
+      setErrors((prev) => ({ ...prev, [eventKey]: "Please enter a valid email address" }));
+      return;
+    }
+
     const inviteeResponses = selectedParty.invitedNames.map((name, index) => {
       const value = String(formData.get(`invitee-${eventKey}-${index}`) ?? "");
       return { name, value };
@@ -240,7 +246,7 @@ export function RSVP() {
     const payload = {
       eventKey,
       invitePartyId: selectedParty.id,
-      email: String(formData.get("email") ?? "").trim(),
+      email,
       inviteeResponses: inviteeResponses.map(({ name, value }) => ({
         name,
         attending: value === "yes",
