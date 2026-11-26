@@ -47,7 +47,7 @@ const faqCategories: FaqCategory[] = [
         question: "What should I wear?",
         answer: [
           "Please visit our Schedule page for attire recommendations for each celebration.",
-          "You do not need to purchase traditional Indian clothing for our wedding. Western formalwear is absolutely welcome! We encourage bright, festive colours and kindly ask that guests avoid all-black, all-white, or black-and-white outfits.",
+          "You do not need to purchase traditional Indian clothing for our wedding. Western formalwear is absolutely welcome! We encourage bright, festive colours. Please avoid black and white.",
           "For those who would like to add a touch of Indian tradition, traditional jewelry, bindis, and henna will be available to enjoy.",
         ],
         image: {

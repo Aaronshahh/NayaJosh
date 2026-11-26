@@ -77,7 +77,7 @@ export function Hero() {
           className={`${reveal} mt-6 font-display text-6xl font-medium tracking-[-0.02em] text-text-light md:text-8xl lg:text-[8.5rem]`}
           style={{ transitionDelay: "300ms" }}
         >
-          Naya <span className="italic text-blush">&amp;</span> Josh
+          Naya <span className="italic text-blush">&amp;</span> Joshua
         </h1>
 
         <div className={`${reveal} mt-8 flex flex-col items-center gap-4`} style={{ transitionDelay: "450ms" }}>

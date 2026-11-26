@@ -41,7 +41,7 @@ const scheduleItems: ScheduleDay[] = [
     attire: {
       label: "Wedding Attire: Semi-formal or Festive Indian Attire",
       paragraphs: [
-        "Mehndi is a celebration of colour, joy, and togetherness! We encourage guests to embrace bright, festive colours and have fun with their outfits. As a small request, we kindly ask that guests avoid all-white or all-black attire.",
+        "Mehndi is a celebration of colour, joy, and togetherness! We encourage guests to embrace bright, festive colours and have fun with their outfits. Please avoid black and white.",
       ],
       image: {
         src: "/images/attire-guide.jpg",
@@ -69,7 +69,7 @@ const scheduleItems: ScheduleDay[] = [
     attire: {
       label: "Dress Code: Formal or Festive Indian Attire",
       paragraphs: [
-        "We encourage guests to embrace festive colours and kindly ask that all-black, all-white, and black-and-white attire be avoided. For more details, please refer to our Dress Guide.",
+        "We encourage guests to embrace festive colours. Please avoid black and white. For more details, please refer to our Dress Guide.",
         "For anyone wearing Western attire who would like to add a touch of Indian tradition, we'll have a selection of traditional jewelry and bindis available to enjoy.",
       ],
       image: {
